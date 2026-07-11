@@ -1,0 +1,58 @@
+{
+  "common": {
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "sort": "क्रमबद्ध करें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "retry": "पुनः प्रयास",
+    "loading": "लोड हो रहा है...",
+    "noResults": "कोई परिणाम नहीं मिला",
+    "offline": "आप ऑफ़लाइन हैं",
+    "syncing": "परिवर्तन सिंक हो रहे हैं..."
+  },
+  "tabs": {
+    "consultation": "परामर्श",
+    "shop": "दुकान",
+    "records": "रिकॉर्ड"
+  },
+  "consultation": {
+    "title": "डॉक्टर खोजें",
+    "bookNow": "अभी बुक करें",
+    "upcoming": "आगामी परामर्श",
+    "cancelBooking": "बुकिंग रद्द करें",
+    "availableSlots": "उपलब्ध स्लॉट",
+    "specialization": "विशेषज्ञता",
+    "experience": "अनुभव",
+    "rating": "रेटिंग",
+    "bookingConfirmed": "बुकिंग की पुष्टि हो गई!",
+    "bookingCancelled": "बुकिंग रद्द हो गई",
+    "slotConflict": "यह स्लॉट अब उपलब्ध नहीं है",
+    "slotExpired": "यह स्लॉट समाप्त हो गया है"
+  },
+  "shop": {
+    "title": "आयुर्वेदिक दुकान",
+    "addToCart": "कार्ट में जोड़ें",
+    "wishlist": "इच्छा सूची",
+    "cart": "कार्ट",
+    "checkout": "चेकआउट",
+    "total": "कुल",
+    "emptyCart": "आपकी कार्ट खाली है",
+    "addedToCart": "कार्ट में जोड़ा गया",
+    "removedFromWishlist": "इच्छा सूची से हटाया गया"
+  },
+  "records": {
+    "title": "स्वास्थ्य रिकॉर्ड",
+    "timeline": "समयरेखा",
+    "labReport": "लैब रिपोर्ट",
+    "prescription": "प्रिस्क्रिप्शन",
+    "consultation": "परामर्श",
+    "vaccination": "टीकाकरण",
+    "allergy": "एलर्जी",
+    "groupByMonth": "महीने के अनुसार",
+    "groupByYear": "वर्ष के अनुसार",
+    "attachments": "संलग्नक"
+  }
+}

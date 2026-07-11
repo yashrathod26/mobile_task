@@ -1,0 +1,58 @@
+{
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "retry": "Retry",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "offline": "You are offline",
+    "syncing": "Syncing changes..."
+  },
+  "tabs": {
+    "consultation": "Consult",
+    "shop": "Shop",
+    "records": "Records"
+  },
+  "consultation": {
+    "title": "Find a Doctor",
+    "bookNow": "Book Now",
+    "upcoming": "Upcoming Consultations",
+    "cancelBooking": "Cancel Booking",
+    "availableSlots": "Available Slots",
+    "specialization": "Specialization",
+    "experience": "Experience",
+    "rating": "Rating",
+    "bookingConfirmed": "Booking confirmed!",
+    "bookingCancelled": "Booking cancelled",
+    "slotConflict": "This slot is no longer available",
+    "slotExpired": "This slot has expired"
+  },
+  "shop": {
+    "title": "Ayurvedic Shop",
+    "addToCart": "Add to Cart",
+    "wishlist": "Wishlist",
+    "cart": "Cart",
+    "checkout": "Checkout",
+    "total": "Total",
+    "emptyCart": "Your cart is empty",
+    "addedToCart": "Added to cart",
+    "removedFromWishlist": "Removed from wishlist"
+  },
+  "records": {
+    "title": "Health Records",
+    "timeline": "Timeline",
+    "labReport": "Lab Report",
+    "prescription": "Prescription",
+    "consultation": "Consultation",
+    "vaccination": "Vaccination",
+    "allergy": "Allergy",
+    "groupByMonth": "Group by Month",
+    "groupByYear": "Group by Year",
+    "attachments": "Attachments"
+  }
+}
